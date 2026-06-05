@@ -1,0 +1,6 @@
+{
+  "name": "계절의 문 세계관 위키",
+  "description": "네 계절 마을과 다크 로맨스 판타지의 세계관, 등장인물(아벨, NPC), 시스템 가이드를 열람할 수 있는 안내서입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
